@@ -1,0 +1,1 @@
+This component shows a colored Swift logo.
