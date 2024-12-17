@@ -21,3 +21,5 @@ Interactions v1.2 has the following components:
 * [[Table]]
 * [[TableColumn]]
 * [[Toggle]]
+* [[Slider]]
+* [[List]]
